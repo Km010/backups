@@ -1,0 +1,39 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:sheep": 3
+    },
+    "minecraft:picked_up": {
+      "minecraft:leaf_litter": 29,
+      "minecraft:oak_log": 11,
+      "minecraft:white_wool": 3,
+      "minecraft:mutton": 5,
+      "minecraft:oak_sapling": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 7557,
+      "minecraft:walk_one_cm": 6979,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 3,
+      "minecraft:damage_taken": 20,
+      "minecraft:play_time": 7557,
+      "minecraft:damage_dealt": 240,
+      "minecraft:jump": 136,
+      "minecraft:time_since_death": 7557,
+      "minecraft:drop": 10,
+      "minecraft:sprint_one_cm": 22595,
+      "minecraft:fall_one_cm": 4365,
+      "minecraft:total_world_time": 7557,
+      "minecraft:fly_one_cm": 27425,
+      "minecraft:walk_on_water_one_cm": 531
+    },
+    "minecraft:mined": {
+      "minecraft:leaf_litter": 1,
+      "minecraft:oak_log": 11
+    },
+    "minecraft:dropped": {
+      "minecraft:leaf_litter": 19
+    }
+  },
+  "DataVersion": 4790
+}
